@@ -1,5 +1,7 @@
 Follow these steps to get your mapping environment running from scratch.
 
+![Image showing the result of this Setup Guide - A PyQt6 Window with a PyQtGraph Plot Widget as a Map](https://github.com/user-attachments/assets/507a4bb2-d949-45b0-95fd-b55db21417bc)
+
 ## Create a Virtual Environment
 It is highly recommended to use a virtual environment to avoid version conflicts between PyQt6 and other Qt-based tools.
 
@@ -42,7 +44,7 @@ if __name__ == "__main__":
         "User-Agent": "MyMapApp/1.0 (contact: email@example.com)"
     }
 
-    w.setWindowTitle("GIS Map Widget")
+    w.setWindowTitle("PyQtGraph GIS")
     layout = QtWidgets.QGridLayout()
     w.setLayout(layout)
 
