@@ -1,4 +1,5 @@
 # Roadmap
 
-- [ ] Create Code Examples
+- [x] Create Code Examples
+- [ ] Move documentation
 - [ ] Write Unittests
